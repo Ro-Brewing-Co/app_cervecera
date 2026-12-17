@@ -1,0 +1,8 @@
+{
+  "appId": "com.brewlab.cerveceria",
+  "appName": "BrewLab",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0b1120"
+  }
+}

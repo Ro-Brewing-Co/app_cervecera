@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Web build output
+dist/
+
+# Local environment and configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.npm/
+.cache/
+
+# Android build and local configuration
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.idea/
+android/*.iml
+
+# Android release artifacts and signing
+*.apk
+*.aab
+*.jks
+*.keystore
